@@ -1,2 +1,2 @@
-# Lighter-Browser
+# Lighter Browser
 Terminal based browser using pywebview
